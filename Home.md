@@ -1,1 +1,1 @@
-Welcome to the BestRoute wiki!
+![](https://travis-ci.org/Will1229/BestRoute.svg?branch=master)
